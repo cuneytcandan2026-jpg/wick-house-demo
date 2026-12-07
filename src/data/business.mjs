@@ -8,6 +8,9 @@ export const BUSINESS = {
   // The demo's Hostinger subdomain. Used for og:url and share images.
   baseUrl: process.env.BASE_URL || 'https://wickhouse.laaradigital.co.uk',
   demo: true,
+  // Takes the live subdomain offline: every request answers 503 and robots.txt
+  // disallows everything. Set to false and push to master to bring it back.
+  offline: true,
 
   // From the Instagram bio and posts.
   instagram: 'wickhouselondon',
